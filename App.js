@@ -29,7 +29,7 @@ export default function App() {
           {/* Аватар */}
           <Image
             style={styles.avatar}
-            source={{ uri: 'https://i.pravatar.cc/150?img=12' }}
+            source={require('./assets/avatar.jpg')}
             resizeMode="cover"
           />
 
